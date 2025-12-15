@@ -1,0 +1,15 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+.vimeo.com	TRUE	/	FALSE	1999999999	__cf_bm	B0sppUJcs_7DYRXMRSOZDaacN1S.9I3NnWY5xqfJIdY-1765521185-1.0.1.1-0kAqiLZpDRJd8EaKlhPYjyUuhLHDyePi1ebpTFTpYD9QCo7s3oxby5y3aShae6L4
+.vimeo.com	TRUE	/	FALSE	1999999999	_cfuvid	4eNq0vPW55WOXCy_sa1ouUc81nXqR4xRd7cpVu69TiY-1765521185663-0.0.1.1-604800000
+player.vimeo.com	TRUE	/	FALSE	1999999999	SameSite	None
+eloidx.com	TRUE	/	FALSE	1999999999	al	KR
+eloidx.com	TRUE	/	FALSE	1999999999	ial	deleted
+eloidx.com	TRUE	/	FALSE	1999999999	ilc_io	deleted
+www.eloidx.com	TRUE	/	FALSE	1999999999	IMWEBVSSID	hjflctegj6jk72242r6n0p4bbk84n4pcu1h00cvb8rha5ri6chj94ihirdk6d3pmj6h98hpdi8rdabk4h33brlsmi6dlqsdjlmhb1t0
+eloidx.com	TRUE	/	FALSE	1999999999	SameSite	None
+eloidx.com	TRUE	/	FALSE	1999999999	ISDID	deleted
+eloidx.com	TRUE	/	FALSE	1999999999	ilc	JPGFEMczvzzPVYhP8BlaWS9N2Kn1KiYaJx4rJ6sINf8%3D
+eloidx.com	TRUE	/	FALSE	1999999999	IMWEB_ACCESS_TOKEN	deleted
+eloidx.com	TRUE	/	FALSE	1999999999	IMWEB_REFRESH_TOKEN	deleted
+

@@ -1,0 +1,11 @@
+@font-face {
+	font-family: 'Daum';
+	src: url('https://vendor-cdn.imweb.me/fonts/Daum_Regular.eot');
+	src: local(※), url('https://vendor-cdn.imweb.me/fonts/Daum_Regular.eot?#iefix') format('embedded-opentype'),
+	url('https://vendor-cdn.imweb.me/fonts/Daum-Regular.woff') format('woff'),
+	url('https://vendor-cdn.imweb.me/fonts/Daum-Regular.woff2') format('woff2'),
+	url('https://vendor-cdn.imweb.me/fonts/Daum_Regular.ttf') format('truetype');
+	font-weight: normal;
+	font-style: normal;
+	font-display: swap;
+}
